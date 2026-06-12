@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/topstep-simulator/static/css/main.e6c13ad2.css",
+    "main.js": "/topstep-simulator/static/js/main.766b462f.js",
+    "static/js/453.2abd191b.chunk.js": "/topstep-simulator/static/js/453.2abd191b.chunk.js",
+    "index.html": "/topstep-simulator/index.html",
+    "main.e6c13ad2.css.map": "/topstep-simulator/static/css/main.e6c13ad2.css.map",
+    "main.766b462f.js.map": "/topstep-simulator/static/js/main.766b462f.js.map",
+    "453.2abd191b.chunk.js.map": "/topstep-simulator/static/js/453.2abd191b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.766b462f.js"
+  ]
+}
